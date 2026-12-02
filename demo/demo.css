@@ -107,12 +107,13 @@ a:hover { color: var(--leaf-deep); }
 }
 .dot { width: 11px; height: 11px; border-radius: 50%; background: #d8d0bd; }
 .address {
-  flex: 1; margin-left: 8px; background: #fff;
+  flex: 1; min-width: 0; margin-left: 8px; background: #fff;
   border: 1px solid var(--line); border-radius: 8px;
   padding: 5px 12px; font-size: 13px; color: var(--muted);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
 }
 .bookmarks-bar {
-  display: flex; align-items: center; gap: 8px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
   padding: 9px 14px; border-bottom: 1px solid var(--line);
   font-size: 13px; color: var(--muted);
 }

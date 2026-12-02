@@ -300,6 +300,7 @@
     '#' + PANEL_ID + ' .lg-title { font-size: 19px; font-weight: 700; margin: 0; }',
     '#' + PANEL_ID + ' .lg-title span { color: #2f6b33; }',
     '#' + PANEL_ID + ' .lg-sub { margin: 4px 0 0; color: #5c665a; font-size: 13px; }',
+    '#' + PANEL_ID + ' .lg-sub2 { margin: 2px 0 0; color: #5c665a; font-size: 13px; }',
     '#' + PANEL_ID + ' .lg-close { position: absolute; top: 12px; right: 12px; border: 1px solid #e3dccb;',
     '  background: #fff; border-radius: 8px; width: 30px; height: 30px; cursor: pointer;',
     '  font-size: 16px; line-height: 1; color: #1c241a; }',
@@ -407,8 +408,9 @@
     head.appendChild(title);
     head.appendChild(el(doc, 'p', 'lg-sub',
       result.unique + ' unique links from ' + result.host +
-      (result.duplicates ? ' · ' + result.duplicates + ' duplicates skipped' : '') +
-      ' · ' + result.internal + ' on this site, ' + result.external + ' external'));
+      (result.duplicates ? ' · ' + result.duplicates + ' duplicates skipped' : '')));
+    head.appendChild(el(doc, 'p', 'lg-sub2',
+      result.internal + ' on this site · ' + result.external + ' external'));
     function closePanel() {
       panel.remove();
       doc.removeEventListener('keydown', onKey);

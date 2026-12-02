@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Messy Page — a linkglean test page</title>
+<meta name="description" content="A deliberately messy page full of links. Open it, click your linkglean bookmark, and watch it sort the mess.">
+<link rel="stylesheet" href="demo.css">
+<style>
+  .messy-nav { display: flex; flex-wrap: wrap; gap: 6px 20px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+  .messy-nav a { font-weight: 600; text-decoration: none; }
+  article { max-width: 640px; padding: 32px 0; }
+  article h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.1; margin: 0 0 8px; }
+  article .byline { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+  article p { margin: 0 0 16px; }
+  article h2 { margin: 28px 0 10px; font-size: 24px; }
+  .messy-footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
+  .messy-footer .cols { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+  .back-top { display: inline-block; margin-top: 24px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="messy-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="index.html#how">How it works</a>
+    <a href="https://github.com/codewithkrrish/linkglean">linkglean on GitHub</a>
+    <a href="https://github.com/codewithkrrish">Krrish on GitHub</a>
+    <a href="mailto:hello@example.com">Contact</a>
+  </nav>
+
+  <article>
+    <h1>Why I still keep a links file</h1>
+    <p class="byline">Posted 2 December 2026 &middot; by the demo author &middot; 4 minute read</p>
+
+    <p>Every article worth reading is really a small pile of links. This one cites the
+      <a href="https://en.wikipedia.org/wiki/Bookmarklet">bookmarklet article on Wikipedia</a>,
+      the <a href="https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorAll">MDN page for querySelectorAll</a>,
+      and the <a href="https://github.com/codewithkrrish/linkglean">linkglean repo itself</a> &mdash; twice,
+      because I keep pointing at it: <a href="https://github.com/codewithkrrish/linkglean">here it is again</a>.</p>
+
+    <h2>The sources</h2>
+    <p>The original paper is a
+      <a href="https://www.w3.org/WAI/ER/tests/xhtml/testsuite/resources/pdf/dummy.pdf">PDF on the W3C site</a>,
+      the dataset is a <a href="https://example.com/data/links-sample.csv">CSV download</a>, and the full
+      archive is a <a href="https://example.com/data/links-archive.zip">ZIP of every source file</a>.
+      There is also a <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">video walkthrough</a> and a
+      <a href="https://x.com/codewithkrrish7">post on X</a> announcing the idea.</p>
+
+    <h2>Images and extras</h2>
+    <p>The header image lives at
+      <a href="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png">this PNG</a>,
+      the diagrams are <a href="https://example.com/diagrams/flow.svg">SVG files</a>, and the episode audio is an
+      <a href="https://example.com/audio/episode-12.mp3">MP3</a>. If you want the slides, they are a
+      <a href="https://example.com/slides/links-talk.pptx">PowerPoint file</a>.</p>
+
+    <p>Questions? Write to <a href="mailto:hello@example.com">hello@example.com</a> or call
+      <a href="tel:+911234567890">+91 12345 67890</a>. Skip the
+      <a href="javascript:void(0)">do-nothing link</a> &mdash; it goes nowhere, and neither does
+      <a href="#top">this anchor</a>.</p>
+
+    <a class="back-top" href="javascript:void(0)">Back to top &uarr;</a>
+  </article>
+
+  <footer class="messy-footer">
+    <div class="cols">
+      <a href="index.html">Home</a>
+      <a href="index.html#how">How it works</a>
+      <a href="https://github.com/codewithkrrish/linkglean">linkglean on GitHub</a>
+      <a href="https://github.com/codewithkrrish">Krrish on GitHub</a>
+      <a href="sitemap.xml">Sitemap</a>
+      <a href="feed.xml">RSS feed</a>
+      <a href="mailto:hello@example.com">hello@example.com</a>
+      <a href="https://example.com/privacy">Privacy</a>
+    </div>
+    <p style="margin-top:16px">This page exists so you can test linkglean on something messy.
+      Install the bookmarklet from <a href="index.html">the demo page</a>, come back here, click it,
+      and check the harvest: duplicates merged, files labelled, junk ignored.</p>
+  </footer>
+
+</div>
+</body>
+</html>

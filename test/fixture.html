@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fixture page — linkglean tests</title>
+</head>
+<body>
+<!--
+  Deliberately messy little page. The test suite reads these anchors and
+  expects: 12 anchors total, 6 unique links, 3 duplicates skipped,
+  3 on this site, 3 external. If you add a link here, update the test.
+-->
+<nav>
+  <a href="/about">About</a>
+  <a href="https://example.com/about">About again</a>
+  <a href="https://example.com/guide.pdf?download=1">Guide PDF</a>
+  <a href="https://github.com/codewithkrrish/linkglean">linkglean repo</a>
+  <a href="https://github.com/codewithkrrish/linkglean">linkglean repo again</a>
+  <a href="https://blog.example.com/post-2">Subdomain post</a>
+  <a href="mailto:hi@example.com">Email me</a>
+  <a href="javascript:void(0)">Do nothing</a>
+  <a href="#top">Back to top</a>
+  <a href="">Empty</a>
+  <a href="https://cdn.example.org/photo.png">A photo</a>
+  <a href="/about">About third time</a>
+</nav>
+</body>
+</html>
